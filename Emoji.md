@@ -50,3 +50,8 @@
 
 ### コードゴルフテクニック
 - 各絵文字は UTF-8 にすると 3 バイトになるものと 4 バイトになるものがあります。
+
+### 過去のコード
+
+- [第3回コードゴルフ大会](https://github.com/hakatashi/esolang-battle/wiki/%E7%AC%AC3%E5%9B%9E%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B4%E3%83%AB%E3%83%95%E5%A4%A7%E4%BC%9A-WriteUp#emoji-kurgm)
+- [第5回東大京大コードゴルフ大会](https://github.com/hakatashi/esolang-battle/wiki/%E7%AC%AC5%E5%9B%9E%E6%9D%B1%E5%A4%A7%E4%BA%AC%E5%A4%A7%E3%82%B3%E3%83%BC%E3%83%89%E3%82%B4%E3%83%AB%E3%83%95%E5%A4%A7%E4%BC%9A-Writeup#emoji-kurgm-%E6%9C%AC%E8%B3%AA-satos___jp-448-bytes)
