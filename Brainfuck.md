@@ -11,6 +11,7 @@
 ### ビジュアライザ・デバッガ
 - [Brainfuck Visualizer](https://fatiherikli.github.io/brainfuck-visualizer/)
 - [オンラインBrainf*ckデバッガ](http://moon.kmc.gr.jp/~prime/brainf_ck/env/)
+- [Brainf**k インタープリタ](https://azisava.sakura.ne.jp/js/bf/)
 
 ### アルゴリズム集
 - [Brainfuck algorithms - Esolang](https://esolangs.org/wiki/Brainfuck_algorithms)
